@@ -1,4 +1,4 @@
-General rules
+1. [General rules](#user-content-0-general-rules)
 1. Formatting
 1. Comments
 1. OOCSS
