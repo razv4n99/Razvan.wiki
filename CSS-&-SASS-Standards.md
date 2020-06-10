@@ -38,7 +38,7 @@ Avoid float: left/right & display: inline-block unless required Both of these th
 **Bad**
 
 <pre>
-.componentTopHeroPanel {
+.<span class="pl-c1">componentTopHeroPanel</span> {
     // code here
 }
 
