@@ -1,12 +1,13 @@
 General rules
-Formatting
-Comments
-OOCSS
-Ordering of property declarations
-Variables
-Mixins
-Extend directive
-0. General rules
+1. Formatting
+1. Comments
+1. OOCSS
+1. Ordering of property declarations
+1. Variables
+1. Mixins
+1. Extend directive
+
+# 0. General rules
 DON'T use "!important" unless you have no other option!
 
 Avoid using "position: absolute;" as much as you can.
