@@ -56,6 +56,7 @@ Avoid float: left/right & display: inline-block unless required Both of these th
 
 ### Do not use ID selectors.
 While it is possible to select elements by ID in CSS, it should generally be considered an anti-pattern. ID selectors introduce an unnecessarily high level of specificity to your rule declarations, and they are not reusable.
+
 For more details, please read [CSS Wizardry's article](https://csswizardry.com/2014/07/hacks-for-dealing-with-specificity/)
 
 **Bad**
