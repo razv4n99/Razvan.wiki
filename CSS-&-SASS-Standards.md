@@ -8,9 +8,9 @@
 1. [Extend directive](#8-extend-directive)
 
 # 1. General rules
-> DON'T use "!important" unless you have no other option!
+> DON'T use **"!important"** unless you have no other option!
 
-> Avoid using "position: absolute;" as much as you can.
+> Avoid using **"position: absolute;"** as much as you can.
 
 > Avoid arbitrary percentages and magic numbers
 
