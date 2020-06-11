@@ -16,7 +16,7 @@
 
 > Avoid custom @media queries
 
-Avoid using position: absolute unless required, as this puts more pressure on you to ensure a consistent layout across screen sizes. It can also create issues when other elements are within the same container. If you must use position absolute, ensure it is inside a position: relative container, and that it behaves as expected when the screen is resized, and when extra content is added (multiple lines etc).
+Avoid using position: absolute unless required, as this puts more pressure on you to ensure a consistent layout across screen sizes. It can also create issues when other elements are within the same container. If you must use position absolute, ensure it is **inside a position: relative container**, and that it behaves as expected when the screen is resized, and when extra content is added (multiple lines etc).
 
 **Avoid arbitrary percentages** - prefer Bootstrap Grid classes.
 
